@@ -1,0 +1,20 @@
+[
+  {
+    "id": "doc1",
+    "title": "Letter from Calcutta",
+    "year": 1872,
+    "type": "Letter",
+    "source": "National Archive",
+    "summary": "Administrative correspondence from British India.",
+    "entities": ["Calcutta", "British Administration", "1872"]
+  },
+  {
+    "id": "doc2",
+    "title": "Newspaper Report on Revolt",
+    "year": 1857,
+    "type": "Newspaper",
+    "source": "Colonial Press",
+    "summary": "Eyewitness account of the 1857 uprising.",
+    "entities": ["1857 Revolt", "Delhi"]
+  }
+]
